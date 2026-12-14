@@ -1,7 +1,7 @@
 library(plyr)
 library(dplyr)
 
-d <- read.table("Experiment2_datafile.txt",col.names=c("Subj","Condition","ItemCode","WNum","Word","Corr","FirstPass"),fill=T)
+d <- read.table("Experiment_2.txt",col.names=c("Subj","Condition","ItemCode","WNum","Word","Corr","FirstPass"),fill=T)
 d <- d[d$FirstPass < 3200 & d$FirstPass > 80,] 
 
 d$Subj = as.factor(d$Subj)
