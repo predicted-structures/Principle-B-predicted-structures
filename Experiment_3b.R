@@ -1,7 +1,7 @@
 library(plyr)
 library(dplyr)
 
-d <- read.table("Experiment3b.txt",col.names=c("Subj","Condition","ItemCode","WNum","Word","Corr","FirstPass"),fill=T)
+d <- read.table("Experiment_3b_.txt",col.names=c("Subj","Condition","ItemCode","WNum","Word","Corr","FirstPass"),fill=T)
 d <- d[d$FirstPass < 3200 & d$FirstPass > 80,] 
 
 str(d)
