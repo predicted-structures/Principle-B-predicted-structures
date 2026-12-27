@@ -1,0 +1,53 @@
+Pronoun/Did and Was
+
+1	How upset with him about the mishap did/was the
+2	How mad at him about the party did/was the
+3	How ashamed of him about the affair did/was the
+4	How delighted with him about the arrest did/was the
+5	How happy with him about the outcome did/was the
+6	How pleased with him about the guest list did/was the
+7	How impressed with her about the publicity did/was the
+8	How ashamed of her about the mistake did/was the
+9	How unhappy with her over the accident did/was the
+10	How delighted with her over the nomination did/was the
+11	How unhappy with her over the incident did/was the
+12	How pleased with her about the award did/was the
+13	How pleased with him about the results did/was the
+14	How confident in him about the decision did/was the
+15	How proud of him about the play did/was the
+16	How frustrated with him over the mistake did/was the
+17	How sure of him about the report did/was the
+18	How upset with him over the event did/was the
+19	How happy with her about the review did/was the
+20	How upset with her about the accident did/was the
+21	How worried about her during the move did/was the
+22	How mad at her about the oversight did/was the
+23	How frustrated with her about the performance did/was the
+24	How annoyed with her over the debate did/was the
+
+Reflexive/Did and Was
+
+1	How upset with himself about the mishap did/was the
+2	How mad at himself about the party did/was the
+3	How ashamed of himself about the affair did/was the
+4	How delighted with himself about the arrest did/was the
+5	How happy with himself about the outcome did/was the
+6	How pleased with himself about the guest list did/was the
+7	How impressed with herself about the publicity did/was the
+8	How ashamed of herself about the mistake did/was the
+9	How unhappy with herself over the accident did/was the
+10	How delighted with herself over the nomination did/was the
+11	How unhappy with herself over the incident did/was the
+12	How pleased with herself about the award did/was the
+13	How pleased with himself about the results did/was the
+14	How confident in himself about the decision did/was the
+15	How proud of himself about the play did/was the
+16	How frustrated with himself over the mistake did/was the
+17	How sure of himself about the report did/was the
+18	How upset with himself over the event did/was the
+19	How happy with herself about the review did/was the
+20	How upset with herself about the accident did/was the
+21	How worried about herself during the move did/was the
+22	How mad at herself about the oversight did/was the
+23	How frustrated with herself about the performance did/was the
+24	How annoyed with herself over the debate did/was the
